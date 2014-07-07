@@ -1,4 +1,6 @@
 # Components list
+Reference: http://docs.camptocamp.net/cgxp/master/lib/plugins.html
+
 ## Component name
 ### Component description
 ### Example
@@ -16,3 +18,4 @@
 * Légende WMS
 * Sélection des couches
 * WMS Browser
+
