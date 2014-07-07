@@ -1,5 +1,7 @@
 # Components list
-Reference: http://docs.camptocamp.net/cgxp/master/lib/plugins.html
+Reference:
+* https://github.com/geoadmin/mf-geoadmin3/tree/master/src/components
+* http://docs.camptocamp.net/cgxp/master/lib/plugins.html
 
 ## Component name
 ### Component description
