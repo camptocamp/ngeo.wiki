@@ -2,6 +2,7 @@
 Reference:
 * https://github.com/geoadmin/mf-geoadmin3/tree/master/src/components
 * http://docs.camptocamp.net/cgxp/master/lib/plugins.html
+* https://github.com/camptocamp/c2cgeoportal/wiki
 
 ## Component name
 ### Component description
