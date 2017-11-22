@@ -33,4 +33,4 @@ Applications are expected to require toplevel Angular modules. When they require
 During migration, the modules of Angular files are added as dependencies both to:
 - the "one-ring" ngeo Angular module (legacy);
 - its top level or extra module.
-At the end of the migration we will remove
+At the end of the migration we will remove the "one-ring" module (and the associated goog.require and module.dependencies.push code)
