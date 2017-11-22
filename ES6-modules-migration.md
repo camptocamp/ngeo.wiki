@@ -46,4 +46,4 @@ As a consequence, it is not a necessity to transform manually goog.provide to go
 
 ## Readers comments
 - I'm not sure about the service for the point 6 *"partials, services, ... are moved to the directory of their top level Angular module, there are no more "partials" or "services" directories"*.
-A service is made to be shared between at least two "things". So, I don't think that make sens to not have a "service" directory. We have services that are only for one component, like the FulltextSearch service. But that's a good example of a bad usage of service. The code can be in the controller directly, the service is useless.
+A service is made to be shared between at least two "things". So, I don't think that make sens to not have a "service" directory. We have services that are only for one component, like the FulltextSearch service. But that's a good example of a bad usage of service. The code can be in the controller directly, the service is useless. [Benjamin]
