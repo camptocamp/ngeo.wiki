@@ -20,18 +20,18 @@
   example for a component:
  `goog.module('ngeo.mycomponent')` ... `exports = angular.module('ngeo.mycomponent', dependencies).component('ngeo.mycomponent', descr)`
  or `goog.provide('ngeo.mycomponent')` ... `ngeo.mycomponent = angular.module('ngeo.mycomponent', dependencies).component('ngeo.mycomponent', descr)`
-  if the component requires some other service / partial, it should require them and add their modules as dependencies (use [] if no dependency)
+  if the component requires some other service / partial, it should require them and add their Angular modules as dependencies (use [] if no dependency). It is the same for external Angular module dependencies: ng-touch, ....
   the created angular module is added as dependency to the "one-ring" module (with ngeo.module.dependencies.push(theModule.name))
 1. Angular files are grouped in Angular "top level" modules
   Example: the search top level module goog.requires the searchdirective (module) and adds it as dependency
   How to split the library in consistent toplevel modules is to be discussed with someone like Stéphane and Alexandre
 1. partials, services, ... are moved to the directory of their top level Angular module, there are no more "partials" or "services" directories
-1. Angular submodules goog.require their content and add them as dependencies: Some code may be very specific or requiring extra dependencies compared to the rest of the module. In that cases an extra module is created next to the toplevel module:
-  example: search/extramodule.js where all these Angular files are added as dependencies.
+1. Very specific Angular files are not added to the top level modules; instead they are added to "extra Angular modules" as dependencies. Extra Angular modules are created next to its toplevel module:
+  example: search/extramodule.js where all these extra Angular files are added as dependencies.
 
 **Notes**
 
-Applications are expected to require toplevel Angular modules. When they require more they will also depend on individual pieces of code.
+Applications are expected to require toplevel Angular modules. When they require more they will also depend on individual Angular files.
 During migration, the modules of Angular files are added as dependencies both to:
 - the "one-ring" ngeo Angular module (legacy);
 - its top level or extra module.
