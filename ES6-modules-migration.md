@@ -22,7 +22,7 @@ New modulular architecture:
   the created angular module is added as dependency to the "one-ring" module (with ngeo.module.dependencies.push(theModule.name))
 - Angular files are grouped in Angular "top level" modules
   Ex: the search top level module goog.requires the searchdirective (module) and adds it as dependency
-  How to split the library in consistent toplevel modules is too be discussed with someone like Stéphane and Alexandre
+  How to split the library in consistent toplevel modules is to be discussed with someone like Stéphane and Alexandre
 - partials, services, ... are moved to the directory of their top level Angular module, there are no more "partials" or "services" directories
   Angular submodules goog.require their content and add them as dependencies:
 - Some code may be very specific or requiring extra dependencies compared to the rest of the module. In that cases an extra module is created next to the toplevel module:
