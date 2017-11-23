@@ -21,7 +21,7 @@
  `goog.module('ngeo.mycomponent')` ... `exports = angular.module('ngeo.mycomponent', dependencies).component('ngeo.mycomponent', descr)`
  or `goog.provide('ngeo.mycomponent')` ... `ngeo.mycomponent = angular.module('ngeo.mycomponent', dependencies).component('ngeo.mycomponent', descr)`
   if the component requires some other service / partial, it should require them and add their Angular modules as dependencies (use [] if no dependency). It is the same for external Angular module dependencies: ng-touch, ....
-  the created angular module is added as dependency to the "one-ring" module (with ngeo.module.dependencies.push(theModule.name))
+  the created angular module is added as dependency to the "one-ring" module (with ngeo.module.requires.push(theModule.name))
 1. Angular files are grouped in Angular "top level" modules
   Example: the search top level module goog.requires the searchdirective (module) and adds it as dependency
   How to split the library in consistent toplevel modules is to be discussed with someone like Stéphane and Alexandre
@@ -74,8 +74,6 @@ Some services are:
   (ex: permalink -> src/permalink/Permalink.js).
 - utilities: move to the src/utils directory
   (ex: ngeo.utils.File.js)
-  
-Some services are utilities: they
 
 ### Naming conventions
 
