@@ -25,7 +25,7 @@
 1. Angular files are grouped in Angular "top level" modules
   Example: the search top level module goog.requires the searchdirective (module) and adds it as dependency
   How to split the library in consistent toplevel modules is to be discussed with someone like Stéphane and Alexandre
-1. partials, services, ... are moved to the directory of their top level Angular module, there are no more "partials" or "services" directories
+1. partials, services, ... are moved to the directory of their top level Angular module, there are no more "partials" or "services" directories. General purpose services can be added to the "src/utils" top level module.
 1. Very specific Angular files are not added to the top level modules; instead they are added to "extra Angular modules" as dependencies. Extra Angular modules are created next to its toplevel module:
   example: search/extramodule.js where all these extra Angular files are added as dependencies.
 
@@ -55,6 +55,7 @@ As a consequence their Angular module should be stored in a "module" property of
 Ex:
 
 goog.module('ngeo.MyService');
+goog.require('ngeo.module');
 exports = class {
   constructor() {
     ...
@@ -63,12 +64,30 @@ exports = class {
 
 const name = 'ngeoMyService';
 exports.module = angular.module(name, []).service(name, exports);
+ngeo.module.requires.push(exports.module.name);
+
+### Finding a directory for a service
+
+Some services are:
+- specific to a task: move to the Angular top level module directory which makes sense.
+- a core feature of the library: move to their own Angular top level module directory
+  (ex: permalink -> src/permalink/Permalink.js).
+- utilities: move to the src/utils directory
+  (ex: ngeo.utils.File.js)
+  
+Some services are utilities: they
+
+### Naming conventions
+
+The permalink service: src/permalink/Permalink.js.
+The search top level module: src/search/module.js.
+The search component/directive: src/search/search.js.
 
 ## Readers comments
 - I'm not sure about the service for the point 6 *"partials, services, ... are moved to the directory of their top level Angular module, there are no more "partials" or "services" directories"*.
 A service is made to be shared between at least two "things". So, I don't think that make sens to not have a "service" directory. We have services that are only for one component, like the FulltextSearch service. But that's a good example of a bad usage of service. The code can be in the controller directly, the service is useless. [Benjamin]
+
 [Guillaume] {
 - the code should be organized in modules/submodules => all what is related to the module should be moved next to it, including partials and services;
 - I think it is fine to have a service for only one component (it is actually a best practice in Angular2+); controllers should ideally be minimalistic, but it is unrelated to the ES6 migration;
-- Some services 
 }
