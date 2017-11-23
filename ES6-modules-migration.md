@@ -44,6 +44,31 @@ The transform to ES6 modules is automatic and has 2 steps:
 - transform goog.module to ES6 modules.
 As a consequence, it is not a necessity to transform manually goog.provide to goog.modules
 
+## Practical indications
+
+### Dealing with services
+
+Service filem must export their constructor instead of the Angular module of the service.
+This is necessary for GCC.
+
+As a consequence their Angular module should be stored in a "module" property of the constructor.
+Ex:
+
+goog.module('ngeo.MyService');
+exports = class {
+  constructor() {
+    ...
+  }
+};
+
+const name = 'ngeoMyService';
+exports.module = angular.module(name, []).service(name, exports);
+
 ## Readers comments
 - I'm not sure about the service for the point 6 *"partials, services, ... are moved to the directory of their top level Angular module, there are no more "partials" or "services" directories"*.
 A service is made to be shared between at least two "things". So, I don't think that make sens to not have a "service" directory. We have services that are only for one component, like the FulltextSearch service. But that's a good example of a bad usage of service. The code can be in the controller directly, the service is useless. [Benjamin]
+[Guillaume] {
+- the code should be organized in modules/submodules => all what is related to the module should be moved next to it, including partials and services;
+- I think it is fine to have a service for only one component (it is actually a best practice in Angular2+); controllers should ideally be minimalistic, but it is unrelated to the ES6 migration;
+- Some services 
+}
