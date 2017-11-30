@@ -100,7 +100,7 @@ Then in the related examples, in the <example>.js :
 - Add your your module as dependencies in the app|gmfapp: `angular.module('(gmf)app', [..., gmf|ngeo.<module>.module.name,...]`
 
 For the applications :
-- In the right `src/controllers/abstract.js`, remove the old goog.require and add the new one.
+- In the right `src/controllers/abstract.js`, remove the old goog.require (nothing to add)
 - In the `contribs/gmf/apps/appmodule.js`, add your require and your new dependency (with `ngeo|gmf.<module>.module.name`)
 
 ## Readers comments
