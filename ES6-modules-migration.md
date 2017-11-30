@@ -79,7 +79,23 @@ Some services are:
 
 The permalink service: src/permalink/Permalink.js.
 The search top level module: src/search/module.js.
-The search component/directive: src/search/search.js.
+The search component: src/search/component.js.
+
+### What must be done to move a component - step by step:
+- Create you directory in the src/<your_module> (contribs/gmf/src/<your_module>)
+- Move your component and eventually the related service inside this folder
+- In each file:
+  - add a `goog.provide('gmf.<module>.<filename>');`
+  - Remove the old goog.provide
+  - Create your module at the top of the file, right after the requires: `gmf|ngeo.<module>.<filename> = angular.module('<module>', [<here, add dependencies of your component like that: gmf|ngeo.<module>.module.name>]`
+  - if the element must be directly available in the gmf module, push the dependencies in the gmf module like that: `gmf.module.requires.push(gmf.<module>.<filename>.name);`
+  - adapt the name of you class|function like this example: from `ngeo|gmf.element` to `ngeo|gmf.<module>.<filename>.element_` (the underscore is used to identify easily the element, we will clean it later)
+  - After the creation of your element, register it in your module: `ngeo|gmf.<module>.<filename>.value|service|...|component('<name>', ngeo|gmf.<module>.<filename>.element_)``. Note that the name should be identical as before if possible. Otherwise all call to this element in AngularJS must be adapted...
+- Create a `src/<module>/module.js` file that will define the dependencies of your new module.
+- Create a `src/<module>/.eslintrc.yaml` file that contains: `extends: [../.eslintrc-googshift.yaml]` (to have a nice linter for your module)
+
+Then in examples and applications:
+ - todo
 
 ## Readers comments
 - I'm not sure about the service for the point 6 *"partials, services, ... are moved to the directory of their top level Angular module, there are no more "partials" or "services" directories"*.
