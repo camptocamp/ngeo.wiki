@@ -94,8 +94,13 @@ The search component: src/search/component.js.
 - Create a `src/<module>/module.js` file that will define the dependencies of your new module.
 - Create a `src/<module>/.eslintrc.yaml` file that contains: `extends: [../.eslintrc-googshift.yaml]` (to have a nice linter for your module)
 
-Then in examples and applications:
- - todo
+Then in the related examples, in the <example>.js :
+- Remove the old goog.require and add the new one to your component: `goog.require('gmf|ngeo.<module>.module');`
+- Add your your module as dependencies in the app|gmfapp: `angular.module('(gmf)app', [..., gmf|ngeo.<module>.module.name,...]`
+
+For the applications :
+- In the right `src/controllers/abstract.js`, remove the old goog.require and add the new one.
+- In the `contribs/gmf/apps/appmodule.js`, add your require and your new dependency (with `ngeo|gmf.<module>.module.name`)
 
 ## Readers comments
 - I'm not sure about the service for the point 6 *"partials, services, ... are moved to the directory of their top level Angular module, there are no more "partials" or "services" directories"*.
