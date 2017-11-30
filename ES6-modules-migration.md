@@ -83,7 +83,8 @@ The search component: src/search/component.js.
 
 ### What must be done to move a component - step by step:
 - Create you directory in the src/<your_module> (contribs/gmf/src/<your_module>)
-- Move your component and eventually the related service inside this folder
+- Move your component and eventually the related service ans partial inside this folder
+- Rename your component as "component.js", the partial as "component.html", the service as "<itsOwnName>.js"
 - In each file:
   - add a `goog.provide('gmf.<module>.<filename>');`
   - Remove the old goog.provide
