@@ -13,7 +13,7 @@
 **New modular architecture**
 1. the ngeo namespace stays in `src/ngeo.js` (with content like ngeo.baseTemplateUrl = 'ngeo';)
 1. the ngeo one-ring Angular module moves to `src/module.js` and is renamed `"ngeo.module"` (this is the module currently required from all files and where we currently register angular components, directives, services, values). This is only transitory, it will be removed at the end of the migration.
-1. the dist entrypoint is created in `src/distmodule.js` and is named `"ngeo.distmodule"`
+1. the dist entrypoint is created in `src/index.js` and is named `"ngeo.distmodule"`
   it requires all top level Angular modules and extras and adds them to its dependencies.
   It is used to generate `dist/ngeo.js` containing the entire library
 1. each Angular file is wrapped in a dedicated Angular module which is stored in `exports` for goog.module or the symbol for goog.provide
