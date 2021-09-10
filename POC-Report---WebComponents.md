@@ -1,7 +1,14 @@
 ## Lit element / HTML
-Integration with AngularJS
+TODO
+
+### Integration with AngularJS
+The attribute are a little bit renamed
+`ng-on-close-panel="mainCtrl.ngeoAuthActive = $event.detail"` => Code called, then the `close-panel` is dispatched from the component
+`ng-prop-login_info_message="mainCtrl.loginInfoMessage"` => set the `loginInfoMessage` of the WebComponent with custom object.
+
 ## State RXJS
 TODO
+
 ## I18n
 Evaluate i18next and lit-localize
 Choice for i18next because with lit-localize we can’t translate text out of the component, and we need to translate some part of the HTML like the page title.
@@ -30,21 +37,31 @@ import i18n from 'i18next';
 html`${i18n.t("Loading {{count}} themes, please wait...")}`
 ```
 ## TypeScript
-TODO
+We choose TypeScript to write the new component as it's largely accepted by `lit-element`, `lit-element` itself is written in TypeScript.
+Other motivation is that we get some limitations in typing in the JSdoc.
+
 ## Service migration
 TODO
-## Simplified API
-Config
-State
-Map
 
+## Simplified API / Separate build
+We provide the following element throw a Singleton available in `window`, then we can access to the in a separate build.
+In this way, by default the HTML page will be compiled by the ngeo build (not modifiable in the project).
+
+### Config
 TODO
-## Separate build
+
+### State
 TODO
+
+### OpenLayers Map
+TODO
+
 ## Component extension
 TODO
+
 ## Example / StoryBook
 Chromatic
 TODO
+
 ## Tests
 TODO
