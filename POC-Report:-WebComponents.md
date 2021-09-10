@@ -27,15 +27,15 @@ Translate just a string in the HTML: Not possible
 
 Translate just a string in the JavaScript(WebComponent):
 ```js
-import i18n from 'i18next';
-html`${i18n.t("Loading themes, please wait...")}`
+import i18next from 'i18next';
+html`${i18next.t("Loading themes, please wait...")}`
 ```
 
 Plural in the JavaScript(WebComponent):
 ```js
-import i18n from 'i18next';
-const i18nConf = {count: themes.length};
-html`${i18n.t("Loading {{count}} themes, please wait...", i18nConf)}`
+import i18next from 'i18next';
+const i18nextConf = {count: themes.length};
+html`${i18next.t("Loading {{count}} themes, please wait...", i18nextConf)}`
 ```
 ## TypeScript
 We choose TypeScript to write the new component as it's largely accepted by `lit-element`, `lit-element` itself is written in TypeScript.
