@@ -6,7 +6,7 @@ The attribute are a little bit renamed
 `ng-on-close-panel="mainCtrl.ngeoAuthActive = $event.detail"` => Code called, then the `close-panel` is dispatched from the component
 `ng-prop-login_info_message="mainCtrl.loginInfoMessage"` => set the `loginInfoMessage` of the WebComponent with custom object.
 
-## State RXJS
+## Store RXJS
 TODO
 
 ## I18n
@@ -54,7 +54,7 @@ In this way, by default the HTML page will be compiled by the ngeo build (not mo
 ### Config
 TODO
 
-### State
+### Store
 TODO
 
 ### OpenLayers Map
