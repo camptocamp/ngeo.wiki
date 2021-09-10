@@ -37,6 +37,8 @@ import i18next from 'i18next';
 const i18nextConf = {count: themes.length};
 html`${i18next.t("Loading {{count}} themes, please wait...", i18nextConf)}`
 ```
+But this can't be used because it breaks the English translating who actually is in the sources...
+
 ## TypeScript
 We choose TypeScript to write the new component as it's largely accepted by `lit-element`, `lit-element` itself is written in TypeScript.
 Other motivation is that we get some limitations in typing in the JSdoc.
