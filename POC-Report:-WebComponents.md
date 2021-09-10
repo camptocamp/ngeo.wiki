@@ -59,9 +59,11 @@ TODO
 ## Component extension
 TODO
 
-## Example / StoryBook
-Chromatic
-TODO
+## Example / [StoryBook](https://storybook.js.org/)
+We will use StoryBook for the new examples
+StoryBook is more than providing the example, with that, we can also do test and review with [Chromatic](https://www.chromatic.com/apps)
+It make a little documentation of a web component
+It will also a base for the tests
 
 ## Tests
 TODO
