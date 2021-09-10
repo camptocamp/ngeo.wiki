@@ -34,7 +34,8 @@ html`${i18n.t("Loading themes, please wait...")}`
 Plural in the JavaScript(WebComponent):
 ```js
 import i18n from 'i18next';
-html`${i18n.t("Loading {{count}} themes, please wait...")}`
+const i18nConf = {count: themes.length};
+html`${i18n.t("Loading {{count}} themes, please wait...", i18nConf)}`
 ```
 ## TypeScript
 We choose TypeScript to write the new component as it's largely accepted by `lit-element`, `lit-element` itself is written in TypeScript.
