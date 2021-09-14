@@ -7,7 +7,12 @@ The attribute are a little bit renamed
 `ng-prop-login_info_message="mainCtrl.loginInfoMessage"` => set the `loginInfoMessage` of the WebComponent with custom object.
 
 ## Store RXJS
-TODO
+
+A store, not a state. Mainly based on https://rxjs.dev/api/index/class/BehaviorSubject, a multicasted observable with a default value. But There are other "Subject" possibilities.
+Works well and without bad surprise. Easy to access, easy to set.
+The code must be simple. One set function should emit one thing.
+The integrity of a stored value must be well checked by the store.
+RXJS offer a lot of operators to play with Observable (see https://rxmarbles.com). From experience, it's better not to use too much of them (the code becomes quickly hard to follow and to change).
 
 ## I18n
 Evaluate i18next and lit-localize
