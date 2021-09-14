@@ -46,6 +46,10 @@ html`${i18next.t("Loading {{count}} themes, please wait...", i18nextConf)}`
 But this can't be used because it breaks the English translating who actually is in the sources...
 Same issue for context: https://www.i18next.com/translation-function/context
 
+## Config
+
+The configuration will be dispatched by RXJS, and be fully typed, see 'src/state/config.ts'.
+
 ## TypeScript
 We choose TypeScript to write the new component as it's largely accepted by `lit-element`, `lit-element` itself is written in TypeScript.
 Other motivation is that we get some limitations in typing in the JSdoc.
