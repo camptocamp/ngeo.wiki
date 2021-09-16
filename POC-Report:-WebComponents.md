@@ -9,10 +9,15 @@ The attribute are a little bit renamed
 ## Store RXJS
 
 A store, not a state. Mainly based on https://rxjs.dev/api/index/class/BehaviorSubject, a multicasted observable with a default value. But There are other "Subject" possibilities.
+
 Works well and without bad surprise. Easy to access, easy to set. Light to implement.
+
 The code must be simple. One set function should emit one thing.
+
 The integrity of a stored value must be well checked by the store.
+
 RXJS offer a lot of operators to play with Observable (see https://rxmarbles.com). From experience, it's better not to use too much of them (the code becomes quickly hard to follow and to change).
+
 Using observable allows use to remove our old events and centralize the state of the application.
 
 ## I18n
@@ -81,7 +86,10 @@ It will also a base for the tests.
 
 ## Tests
 Finally, Cypress is implemented. It has a good end-to-end tests as good unit tests possibilities, embeded ui, good cli... and gives a good feeling (Even if the doc is not so clear if you don't use React).
+
 Testing models and services are mandatory.
+
 As we use Storybook, we don't need the (beta) extension to test components, we can use "the standard way to test" on Storybook pages.
 Using Chromatic, we have a good check on examples. Therefore, testing our component with Cypress is not so useful. But If the evolution of the examples make them more complex, like including a real authentication for the auth component, we should test that with Cypress, via the example. Otherwise, we should use Cypress for more end-to-end tests directly on the apps.
+
 The alternatives would have been Jest, Web Test Runner...
