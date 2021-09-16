@@ -64,6 +64,9 @@ In this way, by default the HTML page will be compiled by the ngeo build (not mo
 ### Config
 TODO
 
+### Store
+TODO
+
 ### OpenLayers Map
 TODO
 
