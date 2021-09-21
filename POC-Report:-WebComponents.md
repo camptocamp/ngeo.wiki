@@ -2,9 +2,13 @@
 TODO
 
 ### Integration with AngularJS
-The attribute are a little bit renamed
-`ng-on-close-panel="mainCtrl.ngeoAuthActive = $event.detail"` => Code called, then the `close-panel` is dispatched from the component
-`ng-prop-login_info_message="mainCtrl.loginInfoMessage"` => set the `loginInfoMessage` of the WebComponent with custom object.
+The attributes are a little bit renamed:
+
+`ng-on-close-panel="mainCtrl.ngeoAuthActive = $event.detail"` => Code called, then the `close-panel` event is dispatched from the component.
+
+`ng-prop-login_info_message="mainCtrl.loginInfoMessage"` => set the property `loginInfoMessage` of the WebComponent with custom object.
+
+Refer to [ngOn](https://docs.angularjs.org/api/ng/directive/ngOn) and [ngProp](https://docs.angularjs.org/api/ng/directive/ngProp) in the AngularJS documentation for full details.
 
 ## Store RXJS
 
