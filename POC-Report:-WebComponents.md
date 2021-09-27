@@ -57,7 +57,7 @@ Same issue for context: https://www.i18next.com/translation-function/context
 
 ## Config
 
-The configuration will be dispatched by RXJS, and be fully typed, see 'src/state/config.ts'.
+The configuration will be dispatched by RXJS, and be fully typed, see `src/state/config.ts`.
 
 Usage:
 ```ts
@@ -76,6 +76,8 @@ this.subscriptions_.push(
 We choose TypeScript to write the new component as it's largely accepted by `lit-element`, `lit-element` itself is written in TypeScript.
 Other motivation is that we get some limitations in typing in the JSdoc.
 
+Translate JavaScrypt to TypeScript, see: https://github.com/camptocamp/ngeo/blob/poc_2.7/docs/codeshift.md
+
 ## Service migration
 TODO
 
@@ -83,14 +85,7 @@ TODO
 We provide the following element throw a Singleton available in `window`, then we can access to the in a separate build.
 In this way, by default the HTML page will be compiled by the ngeo build (not modifiable in the project).
 
-### Config
-TODO
-
-### Store
-TODO
-
-### OpenLayers Map
-TODO
+The states are exposed to be able to use the out of the script (currently: user, config, OpenLayer map).
 
 ## Component extension
 TODO
