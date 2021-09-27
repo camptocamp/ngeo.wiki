@@ -59,6 +59,19 @@ Same issue for context: https://www.i18next.com/translation-function/context
 
 The configuration will be dispatched by RXJS, and be fully typed, see 'src/state/config.ts'.
 
+Usage:
+```ts
+import configuration, {Configuration} from 'ngeo/store/config';
+
+this.subscriptions_.push(
+  configuration.getConfig().subscribe({
+    next: (configuration: Configuration) => {
+      // Use the configuration
+    },
+  })
+);
+```
+
 ## TypeScript
 We choose TypeScript to write the new component as it's largely accepted by `lit-element`, `lit-element` itself is written in TypeScript.
 Other motivation is that we get some limitations in typing in the JSdoc.
