@@ -81,11 +81,26 @@ Translate JavaScrypt to TypeScript, see: https://github.com/camptocamp/ngeo/blob
 ## Service migration
 TODO
 
-## Simplified API / Separate build
+## Separate build
+
 We provide the following element throw a Singleton available in `window`, then we can access to the in a separate build.
 In this way, by default the HTML page will be compiled by the ngeo build (not modifiable in the project).
 
 The states are exposed to be able to use the out of the script (currently: user, config, OpenLayer map).
+
+The goal of the simple application mode is to simplify the migration.
+
+The general idea for the simple application is to completely separate the project and the GeoMapFish code. 
+For the backend by creating a separate container. For the frontend by providing in the config container
+a JavaScript and a CSS, in the addition of what's already in the `vars.yaml` in particular the CSS variable.
+
+The main things that's not possible in this architecture is the authentication (LDAP, ...), and extending the GeoMapFish data model 
+(but it's difficult to maintain). For having a separate class that didn't have to be visible in the admin interface, 
+it can be done in the additional container. But for that, we didn't need to have an advance application we can just extend the image 
+and just override some files.
+
+For the authentication, we can imagine to support SAML 2.0 SSO, and for LDAP we should investigate if it's possible to have a generic
+implementation.
 
 ## Component extension
 TODO
