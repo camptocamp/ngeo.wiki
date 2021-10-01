@@ -94,6 +94,8 @@ The general idea for the simple application is to completely separate the projec
 For the backend by creating a separate container. For the frontend by providing in the config container
 a JavaScript and a CSS, in the addition of what's already in the `vars.yaml` in particular the CSS variable.
 
+See: https://github.com/camptocamp/demo_geomapfish/pull/255
+
 The main things that's not possible in this architecture is the authentication (LDAP, ...), and extending the GeoMapFish data model 
 (but it's difficult to maintain). For having a separate class that didn't have to be visible in the admin interface, 
 it can be done in the additional container. But for that, we didn't need to have an advance application we can just extend the image 
