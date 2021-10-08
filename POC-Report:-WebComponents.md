@@ -26,6 +26,7 @@ Using observable allows use to remove our old events and centralize the state of
 
 ## I18n
 Evaluate i18next and lit-localize
+
 Choice for i18next because with lit-localize we can’t translate text out of the component, and we need to translate some part of the HTML like the page title.
 
 Translate the tag content in the HTML:
@@ -79,7 +80,33 @@ Other motivation is that we get some limitations in typing in the JSdoc.
 Translate JavaScrypt to TypeScript, see: https://github.com/camptocamp/ngeo/blob/poc_2.7/docs/codeshift.md
 
 ## Service migration
-TODO
+
+The principle is to have a class instantiate (a single time) at the end of the file. Here is the canvas of a example service:
+```
+export class MyService {
+
+  property: string;
+
+  constructor() {
+    this.property = 'something';
+  }
+
+  someFunction(param: string): string {
+    this.property = param;
+    return this.property;
+  }
+}
+
+const ngeoMyService = new MyService();
+export default ngeoMyService;
+```
+
+As it is instantiate in the service file itself then exported in a ECMAScript module, we can now import and use it in other files as follow:
+```
+import ngeoMyService from 'path/file';
+
+ngeoMyService.someFunction('hello world');
+```
 
 ## Separate build
 
