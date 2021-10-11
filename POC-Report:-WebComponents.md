@@ -150,6 +150,8 @@ ngeoMyService.someFunction('hello world');
 
 ## Separate build
 
+TODO: Finish
+
 We provide the following element throw a Singleton available in `window`, then we can access to the in a separate build.
 In this way, by default the HTML page will be compiled by the ngeo build (not modifiable in the project).
 
