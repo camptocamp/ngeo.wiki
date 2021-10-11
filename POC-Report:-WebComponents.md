@@ -1,9 +1,45 @@
 ## Lit element / HTML
-The main addition of this POC us the use of Web Components on top of services. For the needs of templating and code structure, we choose write Web-Components using a framework: Lit. It is a small footprint library.
+The main addition of this POC is the use of Web Components on top of services. For the needs of templating and code structure, we choose write Web-Components using a framework: [Lit](https://lit.dev/). This is a small footprint library.
 
-Lit (historically called lit-element) is build around the standards of Web Components.
+Lit (historically called lit-element) is build around [the standards of Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components).
 
 This is well supported in modern frameworks or even native JavaScript. Using such design insures us to get some interoperability for the future and keep the existing code functioning with the rapid evolution of the front-end ecosystem. "More standards, the better".
+
+Web components and it's Lit implementation consists of three main technologies, which can be used together to create versatile custom elements with encapsulated functionality that can be reused wherever you like without fear of code collisions:
+* Custom elements
+* Shadow DOM
+* HTML Templates
+
+Here is a basic example to create a Web Component using Lit (auth.ts):
+```js
+import {html, css, LitElement} from 'lit';
+import {customElement, property} from 'lit/decorators.js';
+
+@customElement('auth')
+export class Auth extends LitElement {
+  static styles = css`p { color: blue }`;
+
+  @property()
+  login = 'Username';
+
+  render() {
+    return html`<p>Hello, ${this.login}!</p>`;
+  }
+}
+
+```
+
+Then we have a HMTL file (index.html):
+```html
+<!DOCTYPE html>
+<head>
+  <script type="module" src="./auth.ts"></script>
+</head>
+<body>
+  <auth login="Someone"></auth>
+</body>
+```
+
 
 ### Integration with AngularJS
 The attributes are a little bit renamed:
