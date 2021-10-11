@@ -82,7 +82,7 @@ Translate JavaScrypt to TypeScript, see: https://github.com/camptocamp/ngeo/blob
 ## Service migration
 
 The principle is to have a class instantiate (a single time) at the end of the file. Here is the canvas of a example service:
-```
+```js
 export class MyService {
 
   property: string;
@@ -102,7 +102,7 @@ export default ngeoMyService;
 ```
 
 As it is instantiate in the service file itself then exported in a ECMAScript module, we can now import and use it in other files as follow:
-```
+```js
 import ngeoMyService from 'path/file';
 
 ngeoMyService.someFunction('hello world');
