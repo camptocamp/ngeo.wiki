@@ -1,7 +1,7 @@
 ## Lit element / HTML
 The main addition of this POC us the use of Web Components on top of services. For the needs of templating and code structure, we choose write Web-Components using a framework: Lit. It is a small footprint library.
 
-Lit (history called lit-element itself) is build around the standards of Web Components.
+Lit (historically called lit-element itself) is build around the standards of Web Components.
 
 This is well supported in modern frameworks or even native JavaScript. Using such design insures us to get some interoperability for the future and keep the existing code functioning with the rapid evolution of the front-end ecosystem. "More standards, the better".
 
