@@ -3,7 +3,7 @@ The main addition of this POC is the use of Web Components on top of services. F
 
 Lit (historically called lit-element) is build around [the standards of Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components).
 
-This is well supported in modern frameworks or even native JavaScript. Using such design insures us to get some interoperability for the future and keep the existing code functioning with the rapid evolution of the front-end ecosystem. "More standards, the better".
+This is well /supported in modern frameworks)[https://custom-elements-everywhere.com/] or even native JavaScript. Using such design insures us to get some interoperability for the future and keep the existing code functioning with the rapid evolution of the front-end ecosystem. "More standards, the better".
 
 Web components and it's Lit implementation consists of three main technologies, which can be used together to create versatile custom elements with encapsulated functionality that can be reused wherever you like without fear of code collisions:
 * Custom elements
