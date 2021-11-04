@@ -1,6 +1,7 @@
 ## Introduction
 
 We archive a POC with those libraries:
+- [TypeScript](https://www.typescriptlang.org/) JavaScript with syntax for types.
 - [Lit](https://www.npmjs.com/package/lit) for the web components.
 - [i18next](https://www.npmjs.com/package/i18next) for the internationalization.
 - [RxJS](https://www.npmjs.com/package/rxjs) for the store.
