@@ -1,13 +1,15 @@
 ## Introduction
 
 We archive a POC with those libraries:
-- [TypeScript](https://www.typescriptlang.org/) JavaScript with syntax for types.
 - [Lit](https://www.npmjs.com/package/lit) for the web components.
 - [i18next](https://www.npmjs.com/package/i18next) for the internationalization.
 - [RxJS](https://www.npmjs.com/package/rxjs) for the store.
 - [Storybook](https://www.npmjs.com/package/@storybook/web-components) for the examples.
 - [Cypress](https://www.npmjs.com/package/cypress) for the tests.
-- [Chromatic](https://www.chromatic.com/) service used to review and test the examples.
+
+We choose to write the new components in [TypeScript](https://www.typescriptlang.org/).
+
+We use the [Chromatic](https://www.chromatic.com/) service to review and test the examples.
 
 ## Lit element / HTML
 The main addition of this POC is the use of Web Components on top of services. For the needs of templating and code structure, we choose write Web-Components using a framework: [Lit](https://lit.dev/). This is a small footprint library.
