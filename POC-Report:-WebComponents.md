@@ -72,11 +72,11 @@ With is more convenient for the developer, and it prevents some issues.
 
 We will have the same thing with data-binding.
 
-See: [expression](https://lit.dev/docs/templates/expressions/).
+See: [Expression](https://lit.dev/docs/templates/expressions/).
 
 We have some available decorator for the properties_
-- `[@state](https://lit.dev/docs/components/properties/#public-properties-and-internal-state)` to define a property that should be listened to trigger a new render of the component.
-- `[@property](https://lit.dev/docs/components/properties/#declare) state and expose the property an attribute in the HTML, with some converter functions.
+- [@state](https://lit.dev/docs/components/properties/#public-properties-and-internal-state) to define a property that should be listened to trigger a new render of the component.
+- [@property](https://lit.dev/docs/components/properties/#declare) state and expose the property an attribute in the HTML, with some converter functions.
 
 The static style is provided in a separate property, and it can be provided as an array, then we can do something like that:
 ```js
