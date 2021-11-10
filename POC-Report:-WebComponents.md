@@ -53,7 +53,7 @@ Then we have a HMTL file (index.html):
 </body>
 ```
 
-#### Advantage against using HTMLelement in vanilla JavaScript
+### Advantage against using HTMLelement in vanilla JavaScript
 
 If we go on this page https://webcomponents.dev/blog/all-the-ways-to-make-a-web-component/ and compare the `HTMLelement` example and
 the `Lit (new) TypeScript` example we can see that the Lit example is a little shorter but not enough to be a good argument, if we see the changes, in the `vanilla` example we can see:
