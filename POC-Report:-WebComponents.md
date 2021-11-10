@@ -53,6 +53,42 @@ Then we have a HMTL file (index.html):
 </body>
 ```
 
+#### Advantage against using HTMLelement in vanilla JavaScript
+
+If we go on this page https://webcomponents.dev/blog/all-the-ways-to-make-a-web-component/ and compare the `HTMLelement` example and
+the `Lit (new) TypeScript` example we can see that the Lit example is a little shorter but not enough to be a good argument, if we see the changes, in the `vanilla` example we can see:
+```html
+  <button id="dec">-</button>
+```
+...
+```js
+    this.shadowRoot.getElementById("dec").onclick = () => this.dec();
+```
+ And in Lit:
+```html
+      <button @click="${this.dec}">-</button>
+```
+With is more convenient for the developer, and it prevents some issues.
+
+We will have the same thing with data-binding.
+
+See: [expression](https://lit.dev/docs/templates/expressions/).
+
+We have some available decorator for the properties_
+- `[@state](https://lit.dev/docs/components/properties/#public-properties-and-internal-state)` to define a property that should be listened to trigger a new render of the component.
+- `[@property](https://lit.dev/docs/components/properties/#declare) state and expose the property an attribute in the HTML, with some converter functions.
+
+The static style is provided in a separate property, and it can be provided as an array, then we can do something like that:
+```js
+  static style = [
+    ...BaseElement.styles,
+    css`
+      <my custom styles>
+    `
+  ];
+```
+With is also more convenient.
+
 
 ### Integration with AngularJS
 The attributes are a little bit renamed:
