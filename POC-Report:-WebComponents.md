@@ -225,7 +225,20 @@ For the authentication, we can imagine to support SAML 2.0 SSO, and for LDAP we 
 implementation.
 
 ## Component extension
-TODO
+
+Looks working as before except for the CSS that is slightly harder to modify with the Shadow DOM elements but still possible.
+
+See: 
+* PR for the demo : https://github.com/camptocamp/demo_geomapfish/pull/281
+* PR for the doc: https://github.com/camptocamp/c2cgeoportal/pull/8911
+
+Note: To facilitate customization of existing classes we should:
+* Always provide use the CSS injection mechanisme in the render template (or in a method in the component).
+* Split the ``render`` methods to multiple smaller methods.
+* Never have long ``constructor`` method (It's not possible to override them !)
+* Static properties and lit-element properties looks not possible to be overridden neither.
+* Keep generally every method as short as possible or split them into multiple smaller one.
+* Continue to export everything that could make sense to be overridden (almost everything).
 
 ## Example / [StoryBook](https://storybook.js.org/)
 We will use StoryBook for the new examples.
