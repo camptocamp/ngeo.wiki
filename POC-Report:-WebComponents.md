@@ -272,6 +272,7 @@ The alternatives would have been Jest, Web Test Runner...
   ...
 </gmf-desktop-canvas>
 ```
+* The `srcapi` (or `gmfapi`) will contains component with more stable API and can be used in the custom build without adding them, but throw the `window` object.
 * We will not have any more SCSS in ngeo, then the project can't set the SCSS variable. We also use shadow DOM then the global CSS isn't used in the web components. The solution is to use the [cssVars](https://camptocamp.github.io/ngeo/master/apidoc/modules/srcapi_store_config.html#gmfOptions-1) where it's possible, note that it pass the shadow DOM, and the [custom CSS](https://camptocamp.github.io/ngeo/master/apidoc/modules/srcapi_store_config.html#gmfCustomCSS-1) to be able to add some CSS to a specific component.
 * We provide some base components ([BaseElement](https://camptocamp.github.io/ngeo/master/apidoc/modules/srcapi_elements_BaseElement.default.html), [ToolButtonElement](https://camptocamp.github.io/ngeo/master/apidoc/modules/srcapi_elements_ToolButtonElement.default.html), [ToolPanelElement](https://camptocamp.github.io/ngeo/master/apidoc/modules/srcapi_elements_ToolPanelElement.default.html)), that already contains the Bootstrap and FontAwesome CSS, we probably need to duplicate them when we will migrate to a new version of bootstrap and maintain tow version of those components.
 
