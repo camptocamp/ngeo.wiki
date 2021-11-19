@@ -261,6 +261,7 @@ The alternatives would have been Jest, Web Test Runner...
 * All the specific views should be moved to a container that will be completely manage by the project. Example-based documentations will be provided to create an image based on [Pyramid](https://trypyramid.com/) and [cornice](https://cornice.readthedocs.io/en/latest/).
   * In the `docker-compose.yaml` you will add your new service with a [build](https://docs.docker.com/compose/compose-file/compose-file-v2/#build)'s configuration to be able to easily build your component with the ./build command.
 * All the UI components should be migrated to web components in a separate build. Example-based documentations will be provided to create a components based on [Lit](https://lit.dev/), and build with [vite](https://vitejs.dev/).
+  * To integrate your JavaScript file in the configuration image, you will add a completely independent section using the [multi-stage build](https://docs.docker.com/develop/develop-images/multistage-build/).
 * The main web page will be simplified by using a component that provided the page structure and the components will be placed by using slots and without attribute, like that: 
 ```html
       <!-- Login -->
