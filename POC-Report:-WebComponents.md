@@ -264,9 +264,13 @@ The alternatives would have been Jest, Web Test Runner...
   * To integrate your JavaScript file in the configuration image, you will add a completely independent section using the [multi-stage build](https://docs.docker.com/develop/develop-images/multistage-build/).
 * The main web page will be simplified by using a component that provided the page structure and the components will be placed by using slots and without attribute, like that: 
 ```html
-      <!-- Login -->
-      <gmf-auth-button slot="tool-button"></gmf-auth-button>
-      <gmf-auth-panel slot="tool-panel-auth"></gmf-auth-panel>
+<gmf-desktop-canvas>
+  ...
+  <!-- Login -->
+  <gmf-auth-button slot="tool-button"></gmf-auth-button>
+  <gmf-auth-panel slot="tool-panel-auth"></gmf-auth-panel>
+  ...
+</gmf-desktop-canvas>
 ```
 
 All those changes in the desktop interface can be done from the version 2.7 of geomapfish.
