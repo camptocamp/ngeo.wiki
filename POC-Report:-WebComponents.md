@@ -255,3 +255,17 @@ As we use Storybook, we don't need the (beta) extension to test components, we c
 Using Chromatic, we have a good check on examples. Therefore, testing our component with Cypress is not so useful. But If the evolution of the examples make them more complex, like including a real authentication for the auth component, we should test that with Cypress, via the example. Otherwise, we should use Cypress for more end-to-end tests directly on the apps.
 
 The alternatives would have been Jest, Web Test Runner...
+
+## All change that affect the project
+
+* All the specific views should be moved to a container that will be completely manage by the project. Example-based documentations will be provided to create an image based on [Pyramid](https://trypyramid.com/) and [cornice](https://cornice.readthedocs.io/en/latest/).
+  * In the `docker-compose.yaml` you will add your new service with a [build](https://docs.docker.com/compose/compose-file/compose-file-v2/#build)'s configuration to be able to easily build your component with the ./build command.
+* All the UI components should be migrated to web components in a separate build. Example-based documentations will be provided to create a components based on [Lit](https://lit.dev/), and build with [vite](https://vitejs.dev/).
+* The main web page will be simplified by using a component that provided the page structure and the components will be placed by using slots and without attribute, like that: 
+```html
+      <!-- Login -->
+      <gmf-auth-button slot="tool-button"></gmf-auth-button>
+      <gmf-auth-panel slot="tool-panel-auth"></gmf-auth-panel>
+```
+
+All those changes in the desktop interface can be done from the version 2.7 of geomapfish.
