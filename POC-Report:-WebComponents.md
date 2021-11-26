@@ -206,7 +206,7 @@ TODO: Finish
 We provide the following element throw a Singleton available in `window`, then we can access to the in a separate build.
 In this way, by default the HTML page will be compiled by the ngeo build (not modifiable in the project).
 
-The states are exposed to be able to use the out of the script (currently: user, config, OpenLayer map).
+The states are exposed to be able to use the out of the script (currently: user, config, OpenLayers map).
 
 The goal of the simple application mode is to simplify the migration.
 
@@ -223,6 +223,9 @@ and just override some files.
 
 For the authentication, we can imagine to support SAML 2.0 SSO, and for LDAP we should investigate if it's possible to have a generic
 implementation.
+
+Finally, here https://camptocamp.github.io/c2cgeoportal/master/integrator/extend_application.html you have all the documentation
+on what and how you can extend the simple application (additional service, additional web component, custom authentication).
 
 ## Component extension
 
