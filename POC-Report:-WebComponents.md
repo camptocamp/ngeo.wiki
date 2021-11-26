@@ -93,7 +93,7 @@ And finally an important point Lit detect the changes in the rendered HTML to re
 
 
 ### Integration with AngularJS
-The attributes are a little bit renamed:
+The attributes are a little renamed:
 
 `ng-on-close-panel="mainCtrl.ngeoAuthActive = $event.detail"` => Code called, then the `close-panel` event is dispatched from the component.
 
@@ -111,7 +111,7 @@ The code must be simple. One set function should emit one thing.
 
 The integrity of a stored value must be well checked by the store.
 
-RXJS offer a lot of operators to play with Observable (see https://rxmarbles.com). From experience, it's better not to use too much of them (the code becomes quickly hard to follow and to change).
+RXJS offer many operators to play with Observable (see https://rxmarbles.com). From experience, it's better not to use too much of them (the code becomes quickly hard to follow and to change).
 
 Using observable allows use to remove our old events and centralize the state of the application.
 
@@ -172,7 +172,7 @@ Translate JavaScrypt to TypeScript, see: https://github.com/camptocamp/ngeo/blob
 
 ## Service migration
 
-The principle is to have a class instantiate (a single time) at the end of the file. Here is the canvas of a example service:
+The principle is to have a class instantiate (a single time) at the end of the file. Here is the canvas of an example service:
 ```js
 export class MyService {
 
@@ -192,7 +192,7 @@ const ngeoMyService = new MyService();
 export default ngeoMyService;
 ```
 
-As it is instantiate in the service file itself then exported in a ECMAScript module, we can now import and use it in other files as follow:
+As it is instantiated in the service file itself then exported in a ECMAScript module, we can now import and use it in other files as follows:
 ```js
 import ngeoMyService from 'path/file';
 
@@ -200,8 +200,6 @@ ngeoMyService.someFunction('hello world');
 ```
 
 ## Separate build
-
-TODO: Finish
 
 We provide the following element throw a Singleton available in `window`, then we can access to the in a separate build.
 In this way, by default the HTML page will be compiled by the ngeo build (not modifiable in the project).
@@ -236,7 +234,7 @@ See:
 * PR for the doc: https://github.com/camptocamp/c2cgeoportal/pull/8911
 
 Note: To facilitate customization of existing classes we should:
-* Always provide use the CSS injection mechanisme in the render template (or in a method in the component).
+* Always provide use the CSS injection mechanism in the render template (or in a method in the component).
 * Split the ``render`` methods to multiple smaller methods.
 * Never have long ``constructor`` method (It's not possible to override them !)
 * Static properties and lit-element properties looks not possible to be overridden neither.
@@ -275,10 +273,10 @@ The alternatives would have been Jest, Web Test Runner...
   ...
 </gmf-desktop-canvas>
 ```
-* The `srcapi` (or `gmfapi`) will contains component with more stable API and can be used in the custom build without adding them, but throw the `window` object.
+* The `srcapi` (or `gmfapi`) will contain components with more stable API and can be used in the custom build without adding them, but throw the `window` object.
 * We will not have any more SCSS in ngeo, then the project can't set the SCSS variable. We also use shadow DOM then the global CSS isn't used in the web components. The solution is to use the [cssVars](https://camptocamp.github.io/ngeo/master/apidoc/modules/srcapi_store_config.html#gmfOptions-1) where it's possible, note that it pass the shadow DOM, and the [custom CSS](https://camptocamp.github.io/ngeo/master/apidoc/modules/srcapi_store_config.html#gmfCustomCSS-1) to be able to add some CSS to a specific component.
 * We provide some base components ([BaseElement](https://camptocamp.github.io/ngeo/master/apidoc/modules/srcapi_elements_BaseElement.default.html), [ToolButtonElement](https://camptocamp.github.io/ngeo/master/apidoc/modules/srcapi_elements_ToolButtonElement.default.html), [ToolPanelElement](https://camptocamp.github.io/ngeo/master/apidoc/modules/srcapi_elements_ToolPanelElement.default.html)), that already contains the Bootstrap and FontAwesome CSS, we probably need to duplicate them when we will migrate to a new version of bootstrap and maintain tow version of those components.
 * GeoMapFish will probably not use any framework like [Vue](https://vuejs.org/) it you require one, you can add it in the custom build.
-* To e.g. change the pyramid authentication you will be required to manually extend the GeoMapFish geoportal image and replace the application initializing file.
+* To e.g. change the pyramid authentication, you will be required to manually extend the GeoMapFish geoportal image and replace the application initializing file.
 
 All those changes in the desktop interface can be done from the version 2.7 of GeoMapFish.
