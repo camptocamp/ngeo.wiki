@@ -11,7 +11,7 @@ graph TD;
     end
     subgraph Permalink Component
     URL
-    PC1[The UI (share)];
+    PC1[The UI - share];
     PC2[Set to the URL];
     end
     subgraph Layer Tree
