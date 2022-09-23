@@ -1,3 +1,5 @@
+Interaction between the Login, the Permalink, and the Layertree throw the state.
+
 ```mermaid
 graph TD;
     PSO[(Original Permalink State)];
@@ -28,3 +30,24 @@ graph TD;
     OC-->CS;
     CS-->C3;
 ```
+
+In simpler component that the layer tree we will not have a dedicated state
+
+The permalink states will be a dictionary with str -> str.
+
+The layertree state can be something like:
+```json
+{
+  "root": {
+    "name": "<name of open theme>",
+    "children_ids": [...]
+    ...
+  },
+  <id-calculated-by-ngeo>: <same as the theme>
+}
+```
+Of hierarchic state?
+
+We will probably also have:
+- Something to store the result of the tree web service.
+- Some event to communicate with the login (reload), the search, the filer, ...
