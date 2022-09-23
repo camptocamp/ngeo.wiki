@@ -31,7 +31,7 @@ graph TD;
     CS-->C3;
 ```
 
-In simpler component that the layer tree we will not have a dedicated state
+In simpler component than the layer tree we will not have a dedicated RXJS state (just an internal state)
 
 The permalink states will be a dictionary with str -> str.
 
