@@ -16,7 +16,7 @@ graph TD;
     end
     subgraph Layer Tree
     C1[Original permalink watcher];
-    C2[Layer tree to permalink statew converter];
+    C2[Layer tree to permalink state converter];
     C3[The UI];
     end    
     URL-->PSO;
