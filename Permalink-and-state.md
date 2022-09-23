@@ -18,7 +18,11 @@ graph TD;
     C1[Original permalink watcher];
     C2[Layer tree to permalink state converter];
     C3[The UI];
+    C4[Search action to state converter];
     end    
+    subgraph Search
+    S1[UI]
+    end
     URL-->PSO;
     UL-->PSO;
     PS-->PC1;
@@ -29,6 +33,8 @@ graph TD;
     C2-->PS;
     OC-->CS;
     CS-->C3;
+    S1-. event with action .->C4
+    C4-->CS
 ```
 
 In simpler component than the layer tree we will not have a dedicated RXJS state (just an internal state)
