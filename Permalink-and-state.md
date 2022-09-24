@@ -32,7 +32,7 @@ graph TD;
     CS-->C2;
     C2-->PS;
     OC-->CS;
-    CS-->C3;
+    CS<-->C3;
     S1-. event with action .->C4
     C4-->CS
 ```
