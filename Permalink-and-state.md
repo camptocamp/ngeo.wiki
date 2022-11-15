@@ -6,8 +6,6 @@ graph TD;
     PS[(Permalink State)];
     CS[(Layer Tree State)];
     OC[Other Component]
-    subgraph Login
-    end
     subgraph Permalink Component
     URL
     PC1[The UI - share];
@@ -18,6 +16,7 @@ graph TD;
     C2[Layer tree to permalink state converter];
     C3[The UI];
     C4[Search action to state converter];
+    C5[The Map];
     end    
     subgraph Search
     S1[UI]
@@ -31,6 +30,7 @@ graph TD;
     C2-->PS;
     OC-->CS;
     CS<-->C3;
+    CS<-->C5;
     S1-. event with action .->C4
     C4-->CS
 ```
