@@ -7,7 +7,6 @@ graph TD;
     CS[(Layer Tree State)];
     OC[Other Component]
     subgraph Login
-    UL[On first login with private layers];
     end
     subgraph Permalink Component
     URL
@@ -15,7 +14,7 @@ graph TD;
     PC2[Set to the URL];
     end
     subgraph Layer Tree
-    C1[Original permalink watcher];
+    C1[Original permalink reader];
     C2[Layer tree to permalink state converter];
     C3[The UI];
     C4[Search action to state converter];
@@ -24,7 +23,6 @@ graph TD;
     S1[UI]
     end
     URL-->PSO;
-    UL-->PSO;
     PS-->PC1;
     PS-->PC2;
     PSO-->C1;
