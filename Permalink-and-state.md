@@ -12,8 +12,8 @@ graph TD;
     PC2[Set to the URL];
     end
     subgraph Layer Tree
-    C1[Original permalink reader];
-    C2[Layer tree to permalink state converter];
+    C1[Original permalink mapper];
+    C2[Permalink mapper];
     C3[The UI];
     C4[Search action to state converter];
     C5[The Map];
