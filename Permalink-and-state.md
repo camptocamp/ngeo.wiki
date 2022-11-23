@@ -33,6 +33,8 @@ graph TD;
     C4-->CS
 ```
 
+All the UI changes should pass throw the state - no direct changes.
+
 In a simpler component than the layer tree, we will not have a dedicated RXJS state (just an internal state)
 
 The permalink states will be a dictionary with str -> str.
