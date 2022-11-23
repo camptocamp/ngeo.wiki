@@ -5,21 +5,20 @@ graph TD;
     PSO[(Original Permalink State)];
     PS[(Permalink State)];
     CS[(Layer Tree State)];
-    OC[Other Component]
-    subgraph Permalink Component
+    subgraph Permalink responcability area
     URL
     PC1[The UI - share];
     PC2[Set to the URL];
     end
-    subgraph Layer Tree
+    subgraph Layer Tree responcability area
     C1[Original permalink mapper];
     C2[Permalink mapper];
     C3[The UI];
     C4[Search action to state converter];
     C5[The Map];
     end    
-    subgraph Search
-    S1[UI]
+    subgraph Other responcability area
+    O[Component]
     end
     URL-->PSO;
     PS-->PC1;
@@ -28,10 +27,9 @@ graph TD;
     C1-->CS;
     CS-->C2;
     C2-->PS;
-    OC-->CS;
+    O -- probabliy by using a function from the LayerTree --> CS;
     CS<-->C3;
     CS<-->C5;
-    S1-. event with action .->C4
     C4-->CS
 ```
 
