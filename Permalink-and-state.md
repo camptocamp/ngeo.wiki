@@ -55,3 +55,81 @@ Of hierarchic state?
 We will probably also have:
 - Something to store the result of the tree web service.
 - Some event to communicate with the search, the filter, ...
+
+
+== Permalink state (Persistent state) ==
+
+Initially:
+
+state:
+```json
+{}
+```
+event:
+```js
+new_state(
+  "tree", 
+  {
+    "tree_groups": "OSM functions mixed",
+    "tree_enable_osm_firestations": "no"
+  }
+);
+```
+=> state:
+```json
+{ 
+  "tree": {
+    "tree_groups": "OSM functions mixed",
+    "tree_enable_osm_firestations": "no"
+  }
+}
+```
+event:
+```js
+new_state(
+  "theme", 
+  {
+    "theme": "Test"
+  }
+);
+```
+=> state:
+```json
+{ 
+  "tree": {
+    "tree_groups": "OSM functions mixed",
+    "tree_enable_osm_firestations": "no"
+  },
+  "theme": {
+    "theme": "Test"
+  }
+}
+```
+event:
+```js
+new_state(
+  "tree", 
+  {
+    "tree_groups": "Test",
+    "tree_enable_test": "yes",
+  }
+);
+```
+=> state:
+```json
+{ 
+  "tree": {
+    "tree_groups": "test",
+    "tree_enable_test": "yes"
+  },
+  "theme": {
+    "theme": "Test"
+  }
+}
+```
+
+Note: that `tree_enable_osm_firestations` is removed.
+
+To create the URL we combine all the state => `?tree_groups=test&tree_enable_test=yes&theme=Test`
+
+If two components have the same key, it's an error => to be defined what we will do...
