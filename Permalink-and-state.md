@@ -28,8 +28,9 @@ graph TD;
     CS-->C2;
     C2-->PS;
     O -- probably by using a generic function --> CS;
-    CS<-->C3;
-    CS<-->C5;
+    CS -- update UI from state --> C3;
+    C3 --> CS;
+    CS-->C5;
     C4-->CS
 ```
 
