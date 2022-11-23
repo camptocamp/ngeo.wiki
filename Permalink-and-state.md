@@ -27,7 +27,7 @@ graph TD;
     C1-->CS;
     CS-->C2;
     C2-->PS;
-    O -- probabliy by using a function from the LayerTree --> CS;
+    O -- probably by using a generic function --> CS;
     CS<-->C3;
     CS<-->C5;
     C4-->CS
