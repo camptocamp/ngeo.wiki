@@ -36,7 +36,7 @@ sanitize-html | secure query result before displaying it
 ESLint | lint
 Chromatic | UI test (screenshot of the examples)
 nvm | select node version
-make |
+make | if needed
 Prettier | code format
 pre-commit | Format, check (simple) code on commit
 
