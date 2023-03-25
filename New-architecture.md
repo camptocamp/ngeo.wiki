@@ -33,6 +33,7 @@ Lib | Remarque
 --- | --------
 Font awesome | icons (investigate integration) css ot js
 sanitize-html | secure query result before displaying it
+[simptip](http://arashm.net/lab/simptip/) | tooltip
 ESLint | lint
 Chromatic | UI test (screenshot of the examples)
 nvm | select node version
@@ -49,7 +50,7 @@ What about projection and Cesium (3d) (who work only on EPSG:3857)
 ### Bootstrap
 
 No more bootstrap, we currently use: [tooltip](https://getbootstrap.com/docs/5.1/components/tooltips/), [dropdown](https://getbootstrap.com/docs/5.1/components/dropdowns/), [modal](https://getbootstrap.com/docs/5.1/components/modal/), [alert](https://getbootstrap.com/docs/5.1/components/alerts/), [popover](https://getbootstrap.com/docs/5.1/components/popovers/) and [collapse](https://getbootstrap.com/docs/5.1/components/collapse/).
-- tooltip => http://arashm.net/lab/simptip/ ?
+- tooltip => [simptip](http://arashm.net/lab/simptip/) ?
 - drop down, alert, collapse: not complicated
 - no more popover
 
