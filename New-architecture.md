@@ -25,7 +25,7 @@ Lib | Remarque
 Vite | Build, …
 Storybook | example, base of UI test
 Cypress | unit + e2e tests
-GitHub |
+GitHub | Code, CI, ... hosting
 
 ## Non-Structural choice
 
