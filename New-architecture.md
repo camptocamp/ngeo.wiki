@@ -3,8 +3,10 @@
 Main changes from the progressive vision:
 - Create a new repository => don't have the old and new in the same repository, this is relay useful for new contributors.
 - Replace Webpack by Vite.
-- Remove Bootstrap.
+- Remove Bootstrap (=> using another lib for tooltip, no more popover).
 - Customize components with part and exportparts instead of putting CSS in the vars.yaml (should be tested).
+
+For simplification, we should have the same layer tree (fewer changes) between mobile and desktop.
 
 ## Not a real choice
 
