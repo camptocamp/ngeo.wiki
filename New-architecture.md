@@ -45,7 +45,9 @@ pre-commit | Format, check (simple) code on commit
 
 ### Map
 
-What about projection and Cesium (3d) (who work only on EPSG:3857)
+What about projection and Cesium (3d) (who work only on EPSG:3857).
+
+We can render a vector tile base layer with maplibre, but only on EPSG:3857.
 
 ### Bootstrap
 
