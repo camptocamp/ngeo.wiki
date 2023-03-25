@@ -1,5 +1,11 @@
 # C2C point of view
 
+Main changes from the progressive vision:
+- Create a new repository => don't have the old and new in the same repository, this is relay useful for new contributors.
+- Replace Webpack by Vite.
+- Remove Bootstrap.
+- Customize components with part and exportparts instead of putting CSS in the vars.yaml (should be tested).
+
 ## Not a real choice
 
 Lib | Remarque
