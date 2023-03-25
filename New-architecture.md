@@ -57,7 +57,9 @@ No more bootstrap, we currently use: [tooltip](https://getbootstrap.com/docs/5.1
 Use shadowdom. Customization with:
 - CSS variable
 - part and exportparts
+
 => standard way to customize the web components with shadow dom.
+
 See: https://www.youtube.com/watch?v=Xt7blcyuw5s
 
 ### Build
