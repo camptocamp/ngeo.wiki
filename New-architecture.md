@@ -69,7 +69,7 @@ function greet(person: string, date: Date) { 
 }
 ```
 
-### Fontawesome:
+### Fontawesome
 
 Used it in js:
 ```js
