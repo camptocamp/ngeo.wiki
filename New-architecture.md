@@ -11,7 +11,7 @@ npm |
 
 Lib | Remarque
 --- | --------
-TypeScrypt | Typing Checking. Real useful on library upgrade (if the library supports it), Auto documentation minimal.
+TypeScrypt | Typing Checking. Real useful for library upgrade (if the library (like OpenLayers) supports it), can ve consider as minimal documentation.
 OpenLayers | geo
 Lit | web components
 RxJS | Store
