@@ -42,6 +42,10 @@ pre-commit | Format, check (simple) code on commit
 
 ## Remarque
 
+### Map
+
+What about projection and Cesium (3d) (who work only on EPSG:3857)
+
 ### Bootstrap
 
 No more bootstrap, we currently use: [tooltip](https://getbootstrap.com/docs/5.1/components/tooltips/), [dropdown](https://getbootstrap.com/docs/5.1/components/dropdowns/), [modal](https://getbootstrap.com/docs/5.1/components/modal/), [alert](https://getbootstrap.com/docs/5.1/components/alerts/), [popover](https://getbootstrap.com/docs/5.1/components/popovers/) and [collapse](https://getbootstrap.com/docs/5.1/components/collapse/).
