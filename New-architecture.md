@@ -42,16 +42,21 @@ pre-commit | Format, check (simple) code on commit
 
 ## Remarque
 
+### Bootstrap
+
 No more bootstrap, we currently use: [tooltip](https://getbootstrap.com/docs/5.1/components/tooltips/), [dropdown](https://getbootstrap.com/docs/5.1/components/dropdowns/), [modal](https://getbootstrap.com/docs/5.1/components/modal/), [alert](https://getbootstrap.com/docs/5.1/components/alerts/), [popover](https://getbootstrap.com/docs/5.1/components/popovers/) and [collapse](https://getbootstrap.com/docs/5.1/components/collapse/).
 - tooltip => http://arashm.net/lab/simptip/ ?
 - drop down, alert, collapse: not complicated
 - no more popover
 
-Lit: Use shadowdom with part and exportparts, standard way to customize the web components with shadow dom.
+### Web components
+Use shadowdom with part and exportparts, standard way to customize the web components with shadow dom.
 
-Webpack replaced by vite.
+### Build
+Webpack replaced by Vite, will me relay simpler
 
-TypeScript: Not so complicated r.g. 
+### TypeScript
+Not so complicated r.g. 
 ```js
 function greet(person, date) {
   console.log(`Hello ${person}, today is ${date.toDateString()}!`);
@@ -64,7 +69,9 @@ function greet(person: string, date: Date) { 
 }
 ```
 
-Fontowesome: used in js:
+### Fontawesome:
+
+Used it in js:
 ```js
 import {library, icon} from '@fortawesome/fontawesome-svg-core';
 import {faSolid} from '@fortawesome/free-solid-svg-icons';
