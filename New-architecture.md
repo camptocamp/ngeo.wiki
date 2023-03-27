@@ -24,7 +24,6 @@ OpenLayers | geo
 Lit | web components
 RxJS | Store
 i18next | Internationalization
-Transifex | Localization
 
 ## Ecosystem structural choice
 
@@ -34,6 +33,7 @@ Vite | Build, …
 Storybook | example, base of UI test
 Cypress | unit + e2e tests
 GitHub | Code, CI, ... hosting
+Transifex | Localization
 
 ## Non-Structural choice
 
