@@ -44,7 +44,7 @@ sanitize-html | secure query result before displaying it
 [simptip](http://arashm.net/lab/simptip/) | tooltip
 ESLint | lint
 Chromatic | UI test (screenshot of the examples)
-nvm | select node version
+nvm | select node version (use `nvm use` to use the node version specified in the file `.nvmrc`)
 make | if needed
 Prettier | code format
 pre-commit | Format, check (simple) code on commit
