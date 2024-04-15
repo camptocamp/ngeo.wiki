@@ -31,6 +31,8 @@ Main tasks:
 
 ### Components
 
+* Features window?
+
 ### OpenID connect
 
 
