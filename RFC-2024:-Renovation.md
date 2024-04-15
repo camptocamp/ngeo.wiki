@@ -25,6 +25,7 @@ Main tasks:
   * Config
   * Layer tree config
 * RXJS
+  * Query features (ro)
 * Signal
     This kind of state become more and more popular, it can be used if needed
 
