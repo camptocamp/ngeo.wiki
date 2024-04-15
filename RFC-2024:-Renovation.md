@@ -27,7 +27,7 @@ Main tasks:
 * RXJS
   * Query features (ro)
 * Signal
-    This kind of state become more and more popular, it can be used if needed
+  * This kind of state become more and more popular, it can be used if needed
 
 ### Components
 
